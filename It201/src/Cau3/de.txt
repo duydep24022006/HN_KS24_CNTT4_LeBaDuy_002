@@ -1,0 +1,7 @@
+Ưng dụng Stack
+Bài toán:Kiểm tra dãy ngoặc hợp le;
+Viết chongw trình yêu câầu ng dùng nhập vào một chuỗi chỉ bao gồm các ký tự dấu ngoặc :
+(),{},[].Hãy sử dụng cấu trúc dữ liệu Stachs(Ngăm xếp) để kiểm tra xem chuỗi dấu ngoặc đó có đóng mở hợp lệ hay không.Gợi ý thuật toán :Duyệt từng ký tự của chuỗi:
+-Nếu là dấu mở (,{,[, hãy đẩy (push) vào Stack
+-Nếu là dấu đóng ),},] hãy lấy (pop) phần tử trên cùng của Stack ra kiểm tra xem có khớp cặp không.Nếu không khớp hoặc Stack đang rỗng ,Chuỗi không hợp lệ.
+-Cuối cùng ,nếu duyệt xong mà Stack rỗng thì chuỗi ngược lại là không hợp lệ.

@@ -1,0 +1,4 @@
+Ưng dụng Stack
+Bài toán:Kiểm tra dãy ngoặc hợp le;
+Viết chongw trình yêu câầu ng dùng nhập vào một chuỗi chỉ bao gồm các ký tự dấu ngoặc :
+(),{},[].Hãy sử dụng cấu trúc dữ liệu Stachs(Ngăm xếp) để kiểm tra xemchupopx
